@@ -23,7 +23,7 @@ get '/route' => sub {
 
 # AUTHOR
 
-Grishkovelli [grishkovelli@gmail.com](http://os-autoinst.github.io/openQA/md-docsgrishkovelli@gmail.com)
+Grishkovelli [grishkovelli@gmail.com](http://mudler.github.io/openQA/wiki/grishkovelli@gmail.com)
 
 # Git
 
