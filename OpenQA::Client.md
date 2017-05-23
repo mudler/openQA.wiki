@@ -17,21 +17,21 @@ my $ua = OpenQA::Client->new(apikey => 'foo', apisecret => 'bar');
 
 # DESCRIPTION
 
-[OpenQA::Client](http://mudler.github.io/openQA/wiki/OpenQA::Client) inherits from [Mojo::UserAgent](http://mudler.github.io/openQA/wiki/Mojo::UserAgent). It
+[OpenQA::Client](https://github.com/mudler/openQA/wiki/OpenQA::Client) inherits from [Mojo::UserAgent](https://github.com/mudler/openQA/wiki/Mojo::UserAgent). It
 automatically sets the correct authentication headers if API key and
 secret are available.
 
 API key and secret can either be set manually in the constructor, via
-attributes or read from a config file. [OpenQA::Client](http://mudler.github.io/openQA/wiki/OpenQA::Client)
+attributes or read from a config file. [OpenQA::Client](https://github.com/mudler/openQA/wiki/OpenQA::Client)
 tries to find a config file in $OPENQA\_CONFIG,
 ~/.config/openqa/client.conf or /etc/openqa/client.conf and reads
 whatever comes first.
 
-See [Mojo::UserAgent](http://mudler.github.io/openQA/wiki/Mojo::UserAgent) for more.
+See [Mojo::UserAgent](https://github.com/mudler/openQA/wiki/Mojo::UserAgent) for more.
 
 # ATTRIBUTES
 
-[OpenQA::Client](http://mudler.github.io/openQA/wiki/OpenQA::Client) implmements the following attributes.
+[OpenQA::Client](https://github.com/mudler/openQA/wiki/OpenQA::Client) implmements the following attributes.
 
 ## apikey
 
@@ -60,7 +60,7 @@ my $ua = OpenQA::Client->new(api => 'localhost');
 my $ua = OpenQA::Client->new(apikey => 'foo', apisecret => 'bar');
 ```
 
-Generate the [OpenQA::Client](http://mudler.github.io/openQA/wiki/OpenQA::Client) object.
+Generate the [OpenQA::Client](https://github.com/mudler/openQA/wiki/OpenQA::Client) object.
 
 # CONFIG FILE FORMAT
 
@@ -75,4 +75,4 @@ secret = bar
 
 # SEE ALSO
 
-[Mojo::UserAgent](http://mudler.github.io/openQA/wiki/Mojo::UserAgent), [Config::IniFiles](http://mudler.github.io/openQA/wiki/Config::IniFiles)
+[Mojo::UserAgent](https://github.com/mudler/openQA/wiki/Mojo::UserAgent), [Config::IniFiles](https://github.com/mudler/openQA/wiki/Config::IniFiles)
